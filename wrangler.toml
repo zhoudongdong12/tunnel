@@ -1,0 +1,7 @@
+name = "tunnel"
+compatibility_date = "2025-11-04"
+pages_build_output_dir = "dist"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "b7b1f8de69604f34b7d869ca38876eda"
